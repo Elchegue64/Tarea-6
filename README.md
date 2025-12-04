@@ -1,0 +1,2 @@
+# Tarea-6
+SICK PLANTS
